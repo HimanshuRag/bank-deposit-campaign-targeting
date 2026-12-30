@@ -1,0 +1,35 @@
+{
+  "overall": {
+    "records": 41188,
+    "subscriptions": 4640,
+    "non_subscriptions": 36548,
+    "contacts": 105754,
+    "subscription_rate_pct": 11.27,
+    "contacts_per_record": 2.57,
+    "contacts_per_subscription": 22.79,
+    "subscriptions_per_100_contacts": 4.39,
+    "contacts_on_non_subscriptions": 96234,
+    "contacts_on_non_subscriptions_pct": 91.0,
+    "naive_avg_previous_days": 962.48,
+    "corrected_avg_previous_days": 6.01,
+    "records_with_previous_days": 1515,
+    "observed_months": 26,
+    "first_period": "2008-05",
+    "last_period": "2010-11"
+  },
+  "holdout_priority_vs_standard": {
+    "difference_pp": 24.04,
+    "ci_low_pp": 19.85,
+    "ci_high_pp": 28.23,
+    "p_value": 1.201102128118653e-27
+  },
+  "holdout_tier1_vs_rest": {
+    "difference_pp": 36.3,
+    "ci_low_pp": 32.17,
+    "ci_high_pp": 40.43,
+    "p_value": 6.567965299702137e-53
+  },
+  "holdout_months_tier1_higher": 9,
+  "holdout_months": 9,
+  "holdout_months_priority_higher": 9
+}

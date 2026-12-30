@@ -1,0 +1,18 @@
+check_order,check_name,severity,result_value,treatment
+1,source_rows,info,41188,Published records; the source has no customer identifier.
+2,staged_rows,info,41188,Must equal source rows.
+3,duplicate_record_id,critical,0,Source row number must be unique.
+4,invalid_or_missing_required_values,critical,0,Pipeline stops if any required value is invalid.
+5,outside_documented_period,critical,0,Reconstructed period must be within the documented range.
+6,exact_repeated_rows,warning,12,Retained because identical rows may be different clients; see deduplicated sensitivity.
+7,unknown_job,warning,330,Retained as unknown; not imputed.
+8,unknown_marital,warning,80,Retained as unknown; not imputed.
+9,unknown_education,warning,1731,Retained as unknown; not imputed.
+10,unknown_credit_default,warning,8597,Retained as unknown; not imputed.
+11,unknown_housing,warning,990,Retained as unknown; not imputed.
+12,unknown_loan,warning,990,Retained as unknown; not imputed.
+13,rows_with_any_unknown_client_field,warning,10700,Rows with at least one unknown client field.
+14,previous_contact_days_sentinel,warning,39673,999 sentinel converted to NULL for elapsed days.
+15,previous_history_without_day_count,warning,4110,"History is identified from previous contacts, not only from pdays."
+16,inconsistent_previous_history,critical,0,"Checks consistency of previous outcome, contacts and days."
+17,zero_duration_calls,warning,4,Retained; duration is used only for post-call reporting.

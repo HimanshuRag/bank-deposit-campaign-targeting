@@ -1,0 +1,6 @@
+duration_band,duration_band_order,records,subscriptions,contacts,subscription_rate_pct,contacts_per_record,contacts_per_subscription,subscriptions_per_100_contacts,record_share_pct,subscription_share_pct,contact_share_pct
+0-60 s,1,4286,1,18927,0.02,4.42,18927.0,0.01,10.41,0.02,17.9
+61-180 s,2,16419,563,39873,3.43,2.43,70.82,1.41,39.86,12.13,37.7
+181-300 s,3,9279,954,20951,10.28,2.26,21.96,4.55,22.53,20.56,19.81
+301-600 s,4,7740,1438,17552,18.58,2.27,12.21,8.19,18.79,30.99,16.6
+Over 600 s,5,3464,1684,8451,48.61,2.44,5.02,19.93,8.41,36.29,7.99

@@ -1,0 +1,13 @@
+year,priority_tier,tier_name,records,subscriptions,contacts,subscription_rate_pct,subscriptions_per_100_contacts
+2008,1,Previous success,35,3,71,8.57,4.23
+2008,2,Student or retired,989,61,2937,6.17,2.08
+2008,3,Previous failure,685,24,1272,3.5,1.89
+2008,4,Remaining clients,25981,1251,73233,4.82,1.71
+2009,1,Previous success,690,392,1221,56.81,32.1
+2009,2,Student or retired,1008,317,2032,31.45,15.6
+2009,3,Previous failure,2739,322,5650,11.76,5.7
+2009,4,Remaining clients,7003,1197,15417,17.09,7.76
+2010,1,Previous success,648,499,1191,77.01,41.9
+2010,2,Student or retired,322,130,655,40.37,19.85
+2010,3,Previous failure,435,153,828,35.17,18.48
+2010,4,Remaining clients,653,291,1247,44.56,23.34

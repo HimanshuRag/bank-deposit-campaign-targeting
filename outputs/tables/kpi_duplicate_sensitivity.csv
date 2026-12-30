@@ -1,0 +1,3 @@
+scenario,records,subscriptions,contacts,subscription_rate_pct
+All published records,41188,4640,105754,11.27
+Repeated exact rows removed,41176,4639,105735,11.27

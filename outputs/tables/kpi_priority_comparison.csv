@@ -1,0 +1,5 @@
+split,queue,records,subscriptions,contacts,subscription_rate_pct,subscriptions_per_100_contacts
+2008-2009 development,Priority (tiers 1-2),2722,773,6261,28.4,12.35
+2008-2009 development,Standard (tiers 3-4),36408,2794,95572,7.67,2.92
+2010 holdout,Priority (tiers 1-2),970,629,1846,64.85,34.07
+2010 holdout,Standard (tiers 3-4),1088,444,2075,40.81,21.4

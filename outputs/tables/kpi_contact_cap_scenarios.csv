@@ -1,0 +1,11 @@
+scope,proposed_cap,records_above_cap,contacts_above_cap,contacts_above_cap_pct,subscriptions_on_records_above_cap,subscription_rate_above_cap_pct
+2010 holdout,1,973,1863,47.51,503,51.7
+2010 holdout,2,449,890,22.7,225,50.11
+2010 holdout,3,213,441,11.25,90,42.25
+2010 holdout,4,106,228,5.81,41,38.68
+2010 holdout,5,61,122,3.11,21,34.43
+All years,1,23546,64566,61.05,2340,9.94
+All years,2,12976,41020,38.79,1129,8.7
+All years,3,7635,28044,26.52,555,7.27
+All years,4,4984,20409,19.3,306,6.14
+All years,5,3385,15425,14.59,186,5.49

@@ -1,0 +1,8 @@
+dimension,category,records,observed_subscriptions,expected_subscriptions,observed_to_expected
+Contact channel,cellular,26144,3853,3677.9,1.05
+Contact channel,telephone,15044,787,962.1,0.82
+Job group,Student or retired,2595,709,634.0,1.12
+Job group,Other jobs,38593,3931,4006.0,0.98
+Previous outcome,success,1373,894,555.1,1.61
+Previous outcome,nonexistent,35563,3141,3223.7,0.97
+Previous outcome,failure,4252,605,861.2,0.7

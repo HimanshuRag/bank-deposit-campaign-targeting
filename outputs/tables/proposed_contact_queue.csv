@@ -1,0 +1,129 @@
+queue_position,record_id,period,priority_tier,tier_name,previous_outcome,job,queue
+1,41082,2010-11,1,Previous success,success,admin.,First priority
+2,41091,2010-11,1,Previous success,success,admin.,First priority
+3,41175,2010-11,1,Previous success,success,retired,First priority
+4,41093,2010-11,1,Previous success,success,admin.,First priority
+5,41154,2010-11,1,Previous success,success,housemaid,First priority
+6,41070,2010-11,1,Previous success,success,services,First priority
+7,41110,2010-11,1,Previous success,success,technician,First priority
+8,41125,2010-11,1,Previous success,success,technician,First priority
+9,41160,2010-11,1,Previous success,success,technician,First priority
+10,41064,2010-11,1,Previous success,success,admin.,First priority
+11,41078,2010-11,1,Previous success,success,blue-collar,First priority
+12,41080,2010-11,1,Previous success,success,services,First priority
+13,41087,2010-11,1,Previous success,success,blue-collar,First priority
+14,41098,2010-11,1,Previous success,success,admin.,First priority
+15,41099,2010-11,1,Previous success,success,student,First priority
+16,41109,2010-11,1,Previous success,success,unknown,First priority
+17,41134,2010-11,1,Previous success,success,self-employed,First priority
+18,41179,2010-11,1,Previous success,success,retired,First priority
+19,41066,2010-11,1,Previous success,success,technician,First priority
+20,41089,2010-11,1,Previous success,success,student,First priority
+21,41090,2010-11,1,Previous success,success,blue-collar,First priority
+22,41100,2010-11,1,Previous success,success,admin.,First priority
+23,41102,2010-11,1,Previous success,success,retired,First priority
+24,41114,2010-11,1,Previous success,success,technician,First priority
+25,41115,2010-11,1,Previous success,success,admin.,First priority
+26,41133,2010-11,1,Previous success,success,unemployed,First priority
+27,41144,2010-11,1,Previous success,success,technician,First priority
+28,41164,2010-11,1,Previous success,success,technician,First priority
+29,41065,2010-11,1,Previous success,success,technician,First priority
+30,41069,2010-11,1,Previous success,success,admin.,First priority
+31,41079,2010-11,1,Previous success,success,admin.,First priority
+32,41101,2010-11,1,Previous success,success,admin.,First priority
+33,41111,2010-11,1,Previous success,success,technician,First priority
+34,41118,2010-11,1,Previous success,success,technician,First priority
+35,41148,2010-11,1,Previous success,success,technician,First priority
+36,41152,2010-11,1,Previous success,success,technician,First priority
+37,41163,2010-11,1,Previous success,success,blue-collar,First priority
+38,41165,2010-11,1,Previous success,success,admin.,First priority
+39,41183,2010-11,1,Previous success,success,unemployed,First priority
+40,41085,2010-11,2,Student or retired,failure,student,Secondary priority
+41,41174,2010-11,2,Student or retired,failure,retired,Secondary priority
+42,41176,2010-11,2,Student or retired,failure,student,Secondary priority
+43,41095,2010-11,2,Student or retired,failure,student,Secondary priority
+44,41188,2010-11,2,Student or retired,failure,retired,Secondary priority
+45,41072,2010-11,2,Student or retired,nonexistent,retired,Secondary priority
+46,41073,2010-11,2,Student or retired,nonexistent,student,Secondary priority
+47,41081,2010-11,2,Student or retired,nonexistent,student,Secondary priority
+48,41135,2010-11,2,Student or retired,nonexistent,student,Secondary priority
+49,41172,2010-11,2,Student or retired,nonexistent,student,Secondary priority
+50,41178,2010-11,2,Student or retired,nonexistent,retired,Secondary priority
+51,41180,2010-11,2,Student or retired,nonexistent,retired,Secondary priority
+52,41184,2010-11,2,Student or retired,nonexistent,retired,Secondary priority
+53,41186,2010-11,2,Student or retired,nonexistent,retired,Secondary priority
+54,41127,2010-11,3,Previous failure,failure,admin.,Standard
+55,41086,2010-11,3,Previous failure,failure,admin.,Standard
+56,41137,2010-11,3,Previous failure,failure,unemployed,Standard
+57,41145,2010-11,3,Previous failure,failure,admin.,Standard
+58,41171,2010-11,3,Previous failure,failure,management,Standard
+59,41067,2010-11,3,Previous failure,failure,technician,Standard
+60,41084,2010-11,3,Previous failure,failure,technician,Standard
+61,41103,2010-11,3,Previous failure,failure,admin.,Standard
+62,41104,2010-11,3,Previous failure,failure,technician,Standard
+63,41075,2010-11,3,Previous failure,failure,blue-collar,Standard
+64,41083,2010-11,3,Previous failure,failure,admin.,Standard
+65,41097,2010-11,3,Previous failure,failure,services,Standard
+66,41105,2010-11,3,Previous failure,failure,admin.,Standard
+67,41106,2010-11,3,Previous failure,failure,admin.,Standard
+68,41107,2010-11,3,Previous failure,failure,admin.,Standard
+69,41113,2010-11,3,Previous failure,failure,admin.,Standard
+70,41119,2010-11,3,Previous failure,failure,technician,Standard
+71,41143,2010-11,3,Previous failure,failure,admin.,Standard
+72,41061,2010-11,3,Previous failure,failure,admin.,Standard
+73,41063,2010-11,3,Previous failure,failure,services,Standard
+74,41068,2010-11,3,Previous failure,failure,admin.,Standard
+75,41071,2010-11,3,Previous failure,failure,admin.,Standard
+76,41074,2010-11,3,Previous failure,failure,admin.,Standard
+77,41094,2010-11,3,Previous failure,failure,technician,Standard
+78,41108,2010-11,3,Previous failure,failure,admin.,Standard
+79,41112,2010-11,3,Previous failure,failure,admin.,Standard
+80,41116,2010-11,3,Previous failure,failure,services,Standard
+81,41122,2010-11,3,Previous failure,failure,admin.,Standard
+82,41136,2010-11,3,Previous failure,failure,technician,Standard
+83,41138,2010-11,3,Previous failure,failure,admin.,Standard
+84,41151,2010-11,3,Previous failure,failure,blue-collar,Standard
+85,41162,2010-11,3,Previous failure,failure,admin.,Standard
+86,41167,2010-11,3,Previous failure,failure,admin.,Standard
+87,41062,2010-11,4,Remaining clients,nonexistent,management,Standard
+88,41076,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+89,41077,2010-11,4,Remaining clients,nonexistent,blue-collar,Standard
+90,41088,2010-11,4,Remaining clients,nonexistent,blue-collar,Standard
+91,41092,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+92,41096,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+93,41117,2010-11,4,Remaining clients,nonexistent,blue-collar,Standard
+94,41120,2010-11,4,Remaining clients,nonexistent,blue-collar,Standard
+95,41121,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+96,41123,2010-11,4,Remaining clients,nonexistent,technician,Standard
+97,41124,2010-11,4,Remaining clients,nonexistent,blue-collar,Standard
+98,41126,2010-11,4,Remaining clients,nonexistent,technician,Standard
+99,41128,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+100,41129,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+101,41130,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+102,41131,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+103,41132,2010-11,4,Remaining clients,nonexistent,management,Standard
+104,41139,2010-11,4,Remaining clients,nonexistent,unemployed,Standard
+105,41140,2010-11,4,Remaining clients,nonexistent,services,Standard
+106,41141,2010-11,4,Remaining clients,nonexistent,management,Standard
+107,41142,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+108,41146,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+109,41147,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+110,41149,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+111,41150,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+112,41153,2010-11,4,Remaining clients,nonexistent,management,Standard
+113,41155,2010-11,4,Remaining clients,nonexistent,technician,Standard
+114,41156,2010-11,4,Remaining clients,nonexistent,housemaid,Standard
+115,41157,2010-11,4,Remaining clients,nonexistent,technician,Standard
+116,41158,2010-11,4,Remaining clients,nonexistent,housemaid,Standard
+117,41159,2010-11,4,Remaining clients,nonexistent,technician,Standard
+118,41161,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+119,41166,2010-11,4,Remaining clients,nonexistent,housemaid,Standard
+120,41168,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+121,41169,2010-11,4,Remaining clients,nonexistent,entrepreneur,Standard
+122,41170,2010-11,4,Remaining clients,nonexistent,services,Standard
+123,41173,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+124,41177,2010-11,4,Remaining clients,nonexistent,housemaid,Standard
+125,41181,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+126,41182,2010-11,4,Remaining clients,nonexistent,admin.,Standard
+127,41185,2010-11,4,Remaining clients,nonexistent,blue-collar,Standard
+128,41187,2010-11,4,Remaining clients,nonexistent,technician,Standard

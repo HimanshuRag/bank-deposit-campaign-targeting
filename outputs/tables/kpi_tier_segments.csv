@@ -1,0 +1,9 @@
+priority_tier,tier_name,split,records,subscriptions,contacts,subscription_rate_pct,subscriptions_per_100_contacts
+1,Previous success,2008-2009 development,725,395,1292,54.48,30.57
+2,Student or retired,2008-2009 development,1997,378,4969,18.93,7.61
+3,Previous failure,2008-2009 development,3424,346,6922,10.11,5.0
+4,Remaining clients,2008-2009 development,32984,2448,88650,7.42,2.76
+1,Previous success,2010 holdout,648,499,1191,77.01,41.9
+2,Student or retired,2010 holdout,322,130,655,40.37,19.85
+3,Previous failure,2010 holdout,435,153,828,35.17,18.48
+4,Remaining clients,2010 holdout,653,291,1247,44.56,23.34

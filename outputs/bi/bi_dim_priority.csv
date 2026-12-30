@@ -1,0 +1,5 @@
+priority_tier,tier_name,tier_rule
+1,Previous success,Previous campaign ended in success
+2,Student or retired,No previous success; student or retired
+3,Previous failure,Previous campaign failed; other job
+4,Remaining clients,No previous campaign; other job

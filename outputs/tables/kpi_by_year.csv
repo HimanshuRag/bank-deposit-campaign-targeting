@@ -1,0 +1,4 @@
+year,records,subscriptions,contacts,subscription_rate_pct,contacts_per_record,contacts_per_subscription,subscriptions_per_100_contacts,record_share_pct,subscription_share_pct,contact_share_pct
+2008,27690,1339,77513,4.84,2.8,57.89,1.73,67.23,28.86,73.3
+2009,11440,2228,24320,19.48,2.13,10.92,9.16,27.78,48.02,23.0
+2010,2058,1073,3921,52.14,1.91,3.65,27.37,5.0,23.13,3.71

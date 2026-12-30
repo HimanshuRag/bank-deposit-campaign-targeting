@@ -1,0 +1,2 @@
+records,subscriptions,non_subscriptions,contacts,subscription_rate_pct,contacts_per_record,contacts_per_subscription,subscriptions_per_100_contacts,contacts_on_non_subscriptions,contacts_on_non_subscriptions_pct,naive_avg_previous_days,corrected_avg_previous_days,records_with_previous_days,observed_months,first_period,last_period
+41188,4640,36548,105754,11.27,2.57,22.79,4.39,96234,91.0,962.48,6.01,1515,26,2008-05,2010-11
